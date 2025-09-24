@@ -1,0 +1,10 @@
+POST http://127.0.0.1:8000/api/reservations/
+Content-Type: application/json
+
+{
+  "nom": "Elio",
+  "email": "elio@test.com",
+  "nombre_personnes": 2,
+  "date_reservation": "2025-09-24",
+  "message": "Test réservation"
+}
